@@ -1,0 +1,24 @@
+{
+  "name": "contact_management",
+  "version": "1.0.0",
+  "description": "MERN Contact manager app",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dhimanshruti/Contact_Management.git"
+  },
+  "keywords": [
+    "mern",
+    "contact",
+    "manager"
+  ],
+  "author": "Shruti Dhiman",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/dhimanshruti/Contact_Management/issues"
+  },
+  "homepage": "https://github.com/dhimanshruti/Contact_Management#readme"
+}
